@@ -1,24 +1,23 @@
 # Víctor Trigo
 
-Ingeniero Estadístico ([UPLA](https://www.upla.cl/portada/)) | Estudiante de Magíster en Estadística ([UV](https://www.uv.cl/))
+Ingeniero Estadístico Candidato a Magíster en Estadística, Docente de Ingeniería en Informática en Duoc UC. Especializado en modelos estadísticos y Machine Learning.
 
-Especializado en modelos estadísticos y machine learning. Actualmente desarrollando mi tesis de postgrado en deep learning aplicado al dataset BraTS 2021 para segmentación de tumores cerebrales en imágenes médicas.
 
 ## Experiencia
 
+**Profesor de Ingeniaría en Informática** | [Duoc UC](https://duoc.cl/)   
+Clases sobre Preprocesamiento y Porogramación para la Ciencia de Datos y Deep Learning.
+
+**Instructor de Data Science** | [Skillnest](https://www.skillnest.com/)  
+Docencia y mentoría en Data Science y Machine Learning aplicado.
+
 **Data Scientist** | [Grupo Defensa](https://grupodefensa.cl/)  
 Modelos predictivos, análisis de datos y visualización para toma de decisiones.
- 
-**Instructor de Data Science** | [Skillnest](https://www.skillnest.com/)  
-Docencia y mentoría en análisis de datos y machine learning aplicado.
-
-**Ayudante Académico** | UPLA & [UNAB](https://www.unab.cl/)  
-Apoyo en cursos de Estadística, Probabilidades e Inferencia.
 
 
 ## Proyecto Actual
 
-Desarrollo de modelos de deep learning para segmentación de imágenes médicas (dataset BraTS 2021) con entrenamiento en GPU local.
+Modelo de deep learning para segmentación de imagenes médicas (BraTS 2021)
 
 
 ## Stack 
@@ -27,7 +26,7 @@ Desarrollo de modelos de deep learning para segmentación de imágenes médicas 
 
 **Frameworks:** TensorFlow, PyTorch
 
-**Áreas:** Estadística, Data Analytics, Data Science, Machine Learning, Deep Learning, Computer Vision
+**Áreas:** Docencia, Estadística, Programación, Data Analytics, Data Science, Machine Learning, Deep Learning, Computer Vision
 
 
 ## Enlaces
