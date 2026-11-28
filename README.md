@@ -1,11 +1,11 @@
 # Víctor Trigo
 
-Ingeniero Estadístico Candidato a Magíster en Estadística, Docente de Ingeniería en Informática en Duoc UC. Especializado en modelos estadísticos y Machine Learning.
+Ingeniero Estadístico y Candidato a Magíster en Estadística, Docente de Ingeniería en Informática en Duoc UC. Especializado en modelos estadísticos y Machine Learning.
 
 
 ## Experiencia
 
-**Profesor de Ingenería en Informática** | [Duoc UC](https://duoc.cl/)   
+**Profesor de Ingeniería en Informática** | [Duoc UC](https://duoc.cl/)   
 Clases sobre Preprocesamiento y Programación para la Ciencia de Datos y Deep Learning.
 
 **Instructor de Data Science** | [Skillnest](https://www.skillnest.com/)  
