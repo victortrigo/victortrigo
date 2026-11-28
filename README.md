@@ -5,8 +5,8 @@ Ingeniero Estadístico Candidato a Magíster en Estadística, Docente de Ingenie
 
 ## Experiencia
 
-**Profesor de Ingeniaría en Informática** | [Duoc UC](https://duoc.cl/)   
-Clases sobre Preprocesamiento y Porogramación para la Ciencia de Datos y Deep Learning.
+**Profesor de Ingenería en Informática** | [Duoc UC](https://duoc.cl/)   
+Clases sobre Preprocesamiento y Programación para la Ciencia de Datos y Deep Learning.
 
 **Instructor de Data Science** | [Skillnest](https://www.skillnest.com/)  
 Docencia y mentoría en Data Science y Machine Learning aplicado.
@@ -17,7 +17,7 @@ Modelos predictivos, análisis de datos y visualización para toma de decisiones
 
 ## Proyecto Actual
 
-Modelo de deep learning para segmentación de imagenes médicas (BraTS 2021)
+Modelo de deep learning para segmentación de imágenes médicas (BraTS 2021)
 
 
 ## Stack 
